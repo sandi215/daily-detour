@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.cell-route {
+  transition: fill 120ms ease;
+}
+
+.cell-tap {
+  cursor: pointer;
+}
